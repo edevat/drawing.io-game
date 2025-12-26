@@ -15,7 +15,7 @@
     "native-base": "^2.13.12",
     "pusher-js": "^5.1.1",
     "react": "16.11.0",
-    "react-native": "0.62.0",
+    "react-native": "0.82.1",
     "react-native-gesture-handler": "^1.6.1",
     "react-native-prompt": "^1.0.0",
     "react-native-reanimated": "^1.7.1",
